@@ -1,1 +1,7 @@
-import streamtlit
+import streamtlit 
+
+streamlit.title("Especialización en python for Analytics")
+
+streamlit.sidebar.title("Parámetros")
+
+streamlit.write("Elaborado por: ")
